@@ -1,0 +1,96 @@
+#logo{
+  height: 90px;/*altura */
+  width: 140px;/*largura */
+}
+ul {
+display: flex;/*indica a propriedade FlexBox */
+flex-direction: row;/*colocar os elelmentos na horizontal ou na vertical */
+
+}
+li a {
+text-decoration: none; /*Remover o sublinhado */
+font-size: 20px;/*Tamanho da fonte */
+color: rgb(0, 0, 0);
+padding: 20px; /*separa os titulos*/
+}
+
+li {
+list-style: none;/*Remover formataçao da lista */
+
+}
+.menu {
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+align-items: center;
+background-color: rgb(255, 255, 255);
+}
+.btn-logo{
+width: 175px;
+height: 45px;
+border-radius: 35px;/*borda do botao*/
+background-color: #ff7b00;/*cor do botao*/
+color: #ffffff;
+font-weight: bold;/*fonte do botao*/
+border: none;/*remove a borda*/
+margin: 25px;/*espacamento externo*/
+}
+
+.a{
+color: #333333;
+}
+
+.banner{
+background-image: url("assents/image.png");
+height: 700px;
+width: 1800px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+margin: auto;
+color: #ffffff;
+align-items: center;
+font-size: 90px;
+
+}
+text{
+font-size: 1000px;
+}
+
+/* Banner text styles */
+.banner .text{
+text-align: center;
+padding: 0 20px;
+}
+
+.banner .text h1{
+font-size: 72px;
+margin: 0;
+line-height: 1.05;
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+.banner .text .subtitle{
+font-size: 20px;
+margin-top: 14px;
+color: rgba(255,255,255,0.95);
+max-width: 900px;
+margin-left: auto;
+margin-right: auto;
+}
+
+@media (max-width: 900px){
+.banner{
+ height: auto;
+ padding: 80px 20px;
+ font-size: unset;
+ background-repeat: no-repeat;
+}
+.banner .text h1{
+ font-size: 36px;
+}
+.banner .text .subtitle{
+ font-size: 16px;
+}
+}
